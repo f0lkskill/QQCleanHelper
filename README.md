@@ -2,7 +2,7 @@
   <img src="logo.png" width="160" alt="后巷生宵 Logo">
 </p>
 
-<h1 align="center">后巷生宵 · QQCleanHelper</h1>
+<h1 align="center">后巷生宵 · astrbot_plugin_qqcleanhelper</h1>
 
 <p align="center">
   基于 AstrBot + OneBot v11（aiocqhttp）的群成员活跃度筛查与快速清理插件
@@ -47,13 +47,13 @@
 1. 将本插件目录放入 AstrBot 的插件目录：
 
    ```
-   AstrBot/data/plugins/QQCleanHelper
+   AstrBot/data/plugins/astrbot_plugin_qqcleanhelper
    ```
 
 2. 确认目录结构至少包含：
 
    ```
-   QQCleanHelper/
+   astrbot_plugin_qqcleanhelper/
    ├── main.py
    ├── __init__.py
    ├── metadata.yaml
@@ -116,7 +116,7 @@
 ## 目录结构
 
 ```
-QQCleanHelper/
+astrbot_plugin_qqcleanhelper/
 ├── main.py          # 插件主体：命令、筛选、踢人逻辑
 ├── __init__.py      # 插件入口与版本信息
 ├── metadata.yaml    # 插件元数据（名称、版本、描述等）

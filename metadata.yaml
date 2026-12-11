@@ -1,7 +1,16 @@
-name: QQCleanHelper
+name: astrbot_plugin_qqcleanhelper
 display_name: 后巷生宵
-version: 2.0.2
-description: 基于 astrbot 插件环境和 onebot11 协议的快速清人插件，支持根据群成员等级和活跃时间进行筛查。
+short_desc: 按群等级与活跃度筛查并清理 QQ 群不活跃成员。
+version: "2.0.2"
+desc: 基于 AstrBot 和 OneBot v11（aiocqhttp）的群成员活跃度筛查与快速清理插件，支持根据群成员等级和活跃时间进行筛选。
 author: folkskill
+repo: https://github.com/f0lkskill/QQCleanHelper
+category: utility
+tags:
+  - QQ
+  - 群管理
+  - 活跃度
+  - 清理
 support_platforms:
   - aiocqhttp
+astrbot_version: ">=4.16"
