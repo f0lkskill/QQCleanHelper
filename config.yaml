@@ -1,0 +1,18 @@
+# 插件配置文件
+
+# 检测未发言的天数
+inactive_days: 7
+
+# 用户等级阈值
+level_threshold: 1
+
+# 数据库表名配置（根据你的实际数据库结构调整）
+user_table: "users"
+message_table: "messages"
+level_field: "level"
+user_id_field: "user_id"
+time_field: "create_time"
+
+# 其他可选配置
+enable_logging: true
+max_results: 100  # 最多显示的用户数量
